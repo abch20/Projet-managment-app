@@ -1,0 +1,61 @@
+/* You can add global styles to this file, and also import other style files */
+@import "_variables.css";
+@import "_status-badges.css";
+@import "_workflow-bar.css";
+@import "@angular/material/theming";
+
+// Define custom theme variables
+$primary-color: #1976d2;
+$accent-color: #ff4081;
+$warn-color: #f44336;
+
+// Custom mixins
+@mixin flex-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+@mixin card-shadow {
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+// Global styles
+html,
+body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  font-family: Roboto, "Helvetica Neue", sans-serif;
+}
+
+.app-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.main-content {
+  flex: 1;
+  padding: 20px;
+}
+
+.mat-mdc-card {
+  @include card-shadow;
+}
+
+.mat-mdc-button {
+  margin: 4px;
+}
+
+.mat-mdc-form-field {
+  width: 100%;
+  margin-bottom: 16px;
+}
+
+// Responsive design
+@media (max-width: 768px) {
+  .main-content {
+    padding: 10px;
+  }
+}

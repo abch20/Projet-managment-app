@@ -1,0 +1,33 @@
+{
+  "app": {
+    "title": "Gestion des Appels d'Offres",
+    "welcome": "Bienvenue"
+  },
+  "menu": {
+    "dashboard": "Tableau de Bord",
+    "tenders": "Appels d'Offres",
+    "projects": "Projets",
+    "bids": "Soumissions",
+    "resources": "Ressources",
+    "settings": "Paramétrages"
+  },
+  "common": {
+    "save": "Enregistrer",
+    "cancel": "Annuler",
+    "edit": "Modifier",
+    "delete": "Supprimer",
+    "confirm": "Confirmer",
+    "loading": "Chargement...",
+    "error": "Erreur",
+    "success": "Succès"
+  },
+  "tender": {
+    "title": "Titre",
+    "description": "Description",
+    "status": "Statut",
+    "budget": "Budget",
+    "openingDate": "Date d'ouverture",
+    "closingDate": "Date de clôture",
+    "requirements": "Exigences"
+  }
+}

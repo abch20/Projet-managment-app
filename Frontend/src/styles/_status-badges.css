@@ -1,0 +1,40 @@
+/* Status Badges */
+.status-badge {
+  display: inline-block;
+  padding: var(--spacing-xs) var(--spacing-sm);
+  border-radius: var(--border-radius-sm);
+  font-size: var(--font-size-xs);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.025em;
+}
+
+.status-badge.status-draft {
+  background-color: var(--status-draft);
+  color: var(--status-draft-text);
+}
+
+.status-badge.status-published {
+  background-color: var(--status-published);
+  color: var(--status-published-text);
+}
+
+.status-badge.status-open {
+  background-color: var(--status-open);
+  color: var(--status-open-text);
+}
+
+.status-badge.status-closed {
+  background-color: var(--status-closed);
+  color: var(--status-closed-text);
+}
+
+.status-badge.status-awarded {
+  background-color: var(--status-awarded);
+  color: var(--status-awarded-text);
+}
+
+.status-badge.status-cancelled {
+  background-color: var(--status-cancelled);
+  color: var(--status-cancelled-text);
+}

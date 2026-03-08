@@ -1,0 +1,6 @@
+@TenderManagement.API_HostAddress = http://localhost:5277
+
+GET {{TenderManagement.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
