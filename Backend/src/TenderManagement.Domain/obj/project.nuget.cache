@@ -1,8 +1,14 @@
 {
   "version": 2,
-  "dgSpecHash": "SiFrI3PbDsc=",
+  "dgSpecHash": "9o45l3nEfKY=",
   "success": true,
-  "projectFilePath": "C:\\Users\\HP EliteBook\\Desktop\\projet-gestion-de-projet\\Backend\\src\\TenderManagement.Domain\\TenderManagement.Domain.csproj",
-  "expectedPackageFiles": [],
+  "projectFilePath": "C:\\Users\\pc cam\\source\\repos\\Projet-managment-app\\Backend\\src\\TenderManagement.Domain\\TenderManagement.Domain.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\pc cam\\.nuget\\packages\\mediatr\\11.1.0\\mediatr.11.1.0.nupkg.sha512",
+    "C:\\Users\\pc cam\\.nuget\\packages\\mediatr.contracts\\1.0.1\\mediatr.contracts.1.0.1.nupkg.sha512",
+    "C:\\Users\\pc cam\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\8.0.24\\microsoft.aspnetcore.app.ref.8.0.24.nupkg.sha512",
+    "C:\\Users\\pc cam\\.nuget\\packages\\microsoft.netcore.app.ref\\8.0.24\\microsoft.netcore.app.ref.8.0.24.nupkg.sha512",
+    "C:\\Users\\pc cam\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\8.0.24\\microsoft.windowsdesktop.app.ref.8.0.24.nupkg.sha512"
+  ],
   "logs": []
 }

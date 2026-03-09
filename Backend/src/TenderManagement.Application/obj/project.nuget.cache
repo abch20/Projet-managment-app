@@ -1,8 +1,17 @@
 {
   "version": 2,
-  "dgSpecHash": "FIfHrCclZ5A=",
+  "dgSpecHash": "tfH14cDptKo=",
   "success": true,
-  "projectFilePath": "C:\\Users\\HP EliteBook\\Desktop\\projet-gestion-de-projet\\Backend\\src\\TenderManagement.Application\\TenderManagement.Application.csproj",
-  "expectedPackageFiles": [],
+  "projectFilePath": "C:\\Users\\pc cam\\source\\repos\\Projet-managment-app\\Backend\\src\\TenderManagement.Application\\TenderManagement.Application.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\pc cam\\.nuget\\packages\\fluentvalidation\\11.6.0\\fluentvalidation.11.6.0.nupkg.sha512",
+    "C:\\Users\\pc cam\\.nuget\\packages\\mediatr\\11.1.0\\mediatr.11.1.0.nupkg.sha512",
+    "C:\\Users\\pc cam\\.nuget\\packages\\mediatr.contracts\\1.0.1\\mediatr.contracts.1.0.1.nupkg.sha512",
+    "C:\\Users\\pc cam\\.nuget\\packages\\mediatr.extensions.microsoft.dependencyinjection\\11.1.0\\mediatr.extensions.microsoft.dependencyinjection.11.1.0.nupkg.sha512",
+    "C:\\Users\\pc cam\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\7.0.0\\microsoft.extensions.dependencyinjection.abstractions.7.0.0.nupkg.sha512",
+    "C:\\Users\\pc cam\\.nuget\\packages\\microsoft.netcore.app.ref\\8.0.24\\microsoft.netcore.app.ref.8.0.24.nupkg.sha512",
+    "C:\\Users\\pc cam\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\8.0.24\\microsoft.windowsdesktop.app.ref.8.0.24.nupkg.sha512",
+    "C:\\Users\\pc cam\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\8.0.24\\microsoft.aspnetcore.app.ref.8.0.24.nupkg.sha512"
+  ],
   "logs": []
 }
