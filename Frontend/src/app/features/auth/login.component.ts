@@ -1,7 +1,7 @@
 import { CommonModule } from "@angular/common";
 import { Component } from "@angular/core";
 import { FormsModule } from "@angular/forms";
-import { RouterModule } from "@angular/router";
+import { Router, RouterModule } from "@angular/router";
 
 @Component({
   selector: "app-login",
@@ -39,7 +39,9 @@ import { RouterModule } from "@angular/router";
                 <input type="checkbox" [(ngModel)]="rememberMe" />
                 <span>Remember me</span>
               </label>
-              <a routerLink="/auth/forgot-password" class="forgot-link">Forgot password?</a>
+              <a routerLink="/auth/forgot-password" class="forgot-link"
+                >Forgot password?</a
+              >
             </div>
 
             <button class="btn-register" (click)="onSignIn()">Sign In</button>
@@ -93,7 +95,6 @@ import { RouterModule } from "@angular/router";
         background: white;
       }
 
-      /* ── Form Side ── */
       .form-side {
         flex: 1;
         display: flex;
@@ -150,7 +151,6 @@ import { RouterModule } from "@angular/router";
       .input-group input:focus {
         border-bottom-color: #7c5cbf;
       }
-
       .input-group input::placeholder {
         color: #bbb;
       }
@@ -204,7 +204,6 @@ import { RouterModule } from "@angular/router";
         transform: translateY(-2px);
         box-shadow: 0 10px 28px rgba(124, 92, 191, 0.45);
       }
-
       .btn-register:active {
         transform: translateY(0);
       }
@@ -222,7 +221,6 @@ import { RouterModule } from "@angular/router";
         text-decoration: none;
       }
 
-      /* ── Deco Side ── */
       .deco-side {
         width: 340px;
         background: linear-gradient(145deg, #6c63ff, #a78bfa, #60a5fa);
@@ -248,7 +246,6 @@ import { RouterModule } from "@angular/router";
         right: -60px;
         animation: float 6s ease-in-out infinite;
       }
-
       .blob-2 {
         width: 160px;
         height: 160px;
@@ -257,7 +254,6 @@ import { RouterModule } from "@angular/router";
         left: -40px;
         animation: float 8s ease-in-out infinite reverse;
       }
-
       .blob-3 {
         width: 100px;
         height: 100px;
@@ -284,14 +280,12 @@ import { RouterModule } from "@angular/router";
         color: white;
         padding: 20px;
       }
-
       .deco-text h2 {
         font-size: 22px;
         font-weight: 800;
         margin-bottom: 8px;
         text-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
       }
-
       .deco-text p {
         font-size: 13px;
         opacity: 0.85;
@@ -315,7 +309,9 @@ export class LoginComponent {
   password = "";
   rememberMe = false;
 
+  constructor(private router: Router) {}
+
   onSignIn(): void {
-    console.log("Sign in:", this.email, this.password);
+    this.router.navigate(["/"]);
   }
 }
