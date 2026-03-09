@@ -11,7 +11,8 @@ export class StatusLabelPipe implements PipeTransform {
       [TenderStatusCode.Draft]: "Brouillon",
       [TenderStatusCode.Published]: "Publié",
       [TenderStatusCode.Open]: "Ouvert",
-      [TenderStatusCode.Closed]: "Fermé",
+      [TenderStatusCode.Closed]: "Clôturé",
+      [TenderStatusCode.Pending]: "En attente",
       [TenderStatusCode.Awarded]: "Attribué",
       [TenderStatusCode.Cancelled]: "Annulé",
     };

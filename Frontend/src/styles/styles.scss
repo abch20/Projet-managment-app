@@ -1,8 +1,8 @@
 /* You can add global styles to this file, and also import other style files */
+@use "@angular/material" as mat;
 @import "_variables.css";
 @import "_status-badges.css";
 @import "_workflow-bar.css";
-@import "@angular/material/theming";
 
 // Define custom theme variables
 $primary-color: #1976d2;

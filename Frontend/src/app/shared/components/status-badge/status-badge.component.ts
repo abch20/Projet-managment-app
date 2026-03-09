@@ -1,7 +1,7 @@
 import { CommonModule } from "@angular/common";
 import { Component, Input } from "@angular/core";
-import { TenderStatusCode } from "../../shared/models/tender.model";
-import { StatusLabelPipe } from "../../shared/pipes/status-label.pipe";
+import { TenderStatusCode } from "../../models/tender.model";
+import { StatusLabelPipe } from "../../pipes/status-label.pipe";
 
 @Component({
   selector: "app-status-badge",

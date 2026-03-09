@@ -6,14 +6,7 @@ import { Pipe, PipeTransform } from "@angular/core";
 })
 export class CurrencyDzPipe implements PipeTransform {
   transform(value: number, currency: string = "DZD"): string {
-    if (value == null) return "";
-
-    const formatted = new Intl.NumberFormat("fr-DZ", {
-      style: "currency",
-      currency: currency,
-      minimumFractionDigits: 2,
-    }).format(value);
-
-    return formatted;
+    if (!value) return "0 " + currency;
+    return value.toLocaleString("fr-DZ") + " " + currency;
   }
 }

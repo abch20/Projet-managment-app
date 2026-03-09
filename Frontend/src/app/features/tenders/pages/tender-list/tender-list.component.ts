@@ -1,9 +1,12 @@
 import { CommonModule } from "@angular/common";
 import { Component, OnInit } from "@angular/core";
 import { RouterModule } from "@angular/router";
-import { StatusBadgeComponent } from "../../../shared/components/status-badge/status-badge.component";
-import { Tender, TenderStatusCode } from "../../../shared/models/tender.model";
-import { CurrencyDzPipe } from "../../../shared/pipes/currency-dz.pipe";
+import { StatusBadgeComponent } from "../../../../shared/components/status-badge/status-badge.component";
+import {
+  Tender,
+  TenderStatusCode,
+} from "../../../../shared/models/tender.model";
+import { CurrencyDzPipe } from "../../../../shared/pipes/currency-dz.pipe";
 
 @Component({
   selector: "app-tender-list",
@@ -63,14 +66,12 @@ import { CurrencyDzPipe } from "../../../shared/pipes/currency-dz.pipe";
       .tender-list {
         padding: 20px;
       }
-
       .header {
         display: flex;
         justify-content: space-between;
         align-items: center;
         margin-bottom: 20px;
       }
-
       .btn-primary {
         background-color: #2196f3;
         color: white;
@@ -79,7 +80,6 @@ import { CurrencyDzPipe } from "../../../shared/pipes/currency-dz.pipe";
         border-radius: 4px;
         cursor: pointer;
       }
-
       .btn-secondary {
         background-color: #f5f5f5;
         color: #333;
@@ -88,31 +88,26 @@ import { CurrencyDzPipe } from "../../../shared/pipes/currency-dz.pipe";
         border-radius: 4px;
         cursor: pointer;
       }
-
       .table-container {
         background: white;
         border-radius: 8px;
         box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
         overflow: hidden;
       }
-
       .tender-table {
         width: 100%;
         border-collapse: collapse;
       }
-
       .tender-table th,
       .tender-table td {
         padding: 12px;
         text-align: left;
         border-bottom: 1px solid #eee;
       }
-
       .tender-table th {
         background-color: #f5f5f5;
         font-weight: 600;
       }
-
       .tender-table tr:hover {
         background-color: #f9f9f9;
         cursor: pointer;
@@ -126,12 +121,10 @@ export class TenderListComponent implements OnInit {
   constructor() {}
 
   ngOnInit(): void {
-    // Load tenders
     this.loadTenders();
   }
 
   loadTenders(): void {
-    // Mock data
     this.tenders = [
       {
         id: 1,
