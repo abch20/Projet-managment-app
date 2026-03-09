@@ -39,7 +39,7 @@ import { RouterModule } from "@angular/router";
                 <input type="checkbox" [(ngModel)]="rememberMe" />
                 <span>Remember me</span>
               </label>
-              <a href="#" class="forgot-link">Forgot password?</a>
+              <a routerLink="/auth/forgot-password" class="forgot-link">Forgot password?</a>
             </div>
 
             <button class="btn-register" (click)="onRegister()">Sign Up</button>
