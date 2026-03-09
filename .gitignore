@@ -1,3 +1,42 @@
-TenderManagement.sln
-.git/
-dist/
+# Backend (ASP.NET)
+*bin/
+
+*obj/
+backend/*.vs/
+backend/*.vscode/
+backend/*.user
+backend/*.suo
+backend/*appsettings.Development.json
+backend/*node_modules/
+backend/.env
+
+# Frontend (Angular)
+front/*node_modules/
+front/dist/
+front/.angular/
+front/.vscode/
+front/.env
+front/.env.local
+front/npm-debug.log*
+front/yarn-error.log*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.code-workspace
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+*obj/
+.vs
