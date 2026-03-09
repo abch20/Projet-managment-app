@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("TenderManagement.Domain")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+aea1c10d14afd993ed1e6488fe889a89b2d544ec")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a3e769a7453d726de9999ce49cd1f23485531e8c")]
 [assembly: System.Reflection.AssemblyProductAttribute("TenderManagement.Domain")]
 [assembly: System.Reflection.AssemblyTitleAttribute("TenderManagement.Domain")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

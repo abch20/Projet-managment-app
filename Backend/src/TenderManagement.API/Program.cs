@@ -8,9 +8,10 @@ using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.IdentityModel.Tokens;
 using Microsoft.OpenApi.Models;
+using TenderManagement.API.Middlewares;
 using TenderManagement.Application.Common.Behaviors;
 using TenderManagement.Application.Common.Interfaces;
-using TenderManagement.Domain.Entities;                    // ← ADD THIS
+using TenderManagement.Domain.Entities;
 using TenderManagement.Infrastructure.Persistence;
 using TenderManagement.Infrastructure.Persistence.Repositories;
 using TenderManagement.Infrastructure.Services;
@@ -219,20 +220,34 @@ if (app.Environment.IsDevelopment())
     using var scope = app.Services.CreateScope();
     var db = scope.ServiceProvider.GetRequiredService<ApplicationDbContext>();
     var userManager = scope.ServiceProvider.GetRequiredService<UserManager<AppUser>>();
+    var roleManager = scope.ServiceProvider.GetRequiredService<RoleManager<AppRole>>(); // ✅ add
 
     await db.Database.MigrateAsync();
-    await SeedAdminUserAsync(userManager);
+    await SeedAdminUserAsync(userManager, roleManager); // ✅ update call
 }
 
 app.Run();
 
 // ─── Seed default admin user ────────────────────────────────────────────────
-static async Task SeedAdminUserAsync(UserManager<AppUser> userManager)
+static async Task SeedAdminUserAsync(
+    UserManager<AppUser> userManager,
+    RoleManager<AppRole> roleManager)
 {
     const string adminEmail = "admin@tender.dz";
 
+    // Ensure Admin role exists before assigning it
+    if (!await roleManager.RoleExistsAsync(AppRole.Names.Admin))
+    {
+        await roleManager.CreateAsync(new AppRole
+        {
+            Name = AppRole.Names.Admin,
+            NormalizedName = AppRole.Names.Admin.ToUpperInvariant(),
+            Description = "Full system access"
+        });
+    }
+
     if (await userManager.FindByEmailAsync(adminEmail) is not null)
-        return; // Already seeded
+        return;
 
     var admin = new AppUser
     {
